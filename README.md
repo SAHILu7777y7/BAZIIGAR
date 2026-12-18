@@ -256,7 +256,7 @@ src="https://www.facebook.com/tr?id=1040393278625862&ev=PageView&noscript=1"
 
     <!-- 2. Channel name -->
     <h1 class="channel-name reveal">
-        <span class="sym-ram">BAZIGAR x VIP</span><span class="sym-x">x</span><span class="sym-win">BHAI</span><span class="ticker-caret">&nbsp;</span>
+        <span class="sym-ram">BAZIGAR x VIP</span><span class="sym-x">x</span><span class="sym-win"></span><span class="ticker-caret">&nbsp;</span>
     </h1>
 
     <!-- 3. Buttons -->
