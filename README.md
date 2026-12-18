@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta property="og:title" content="Learn & Grow – Your Daily Dose of Knowledge" />
 <meta property="og:description" content="Smart learning, simplified concepts, and real insights — all in one place. Join our community of curious minds." />
-<meta property="og:image" content="BAZIGAR x VIP.jpg" />
+<meta property="og:image" content="BAZIGAR x VIP.kkk.jpg" />
 <meta property="og:url" content="https://rawat7.github.io" />
 <meta property="og:type" content="website" />
 
@@ -250,7 +250,7 @@ src="https://www.facebook.com/tr?id=1040393278625862&ev=PageView&noscript=1"
         <div class="ping-ring d3"></div>
         <div class="profile-frame"></div>
         <div class="profile-photo">
-            <img src="BAZIGAR x VIP.jpg" alt="Profile" />
+            <img src="BAZIGAR x VIP.kkk.jpg" alt="Profile" />
         </div>
     </div>
 
