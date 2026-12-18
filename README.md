@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta property="og:title" content="Learn & Grow – Your Daily Dose of Knowledge" />
 <meta property="og:description" content="Smart learning, simplified concepts, and real insights — all in one place. Join our community of curious minds." />
-<meta property="og:image" content="BAZIGAR VIP.kkk.photo_2026-10-29_10-11-21.photo_2026-10-29_10-11-21.jpg" />
+<meta property="og:image" content="BAZIGAR VIP.kkk.photo_2026-10-29_10-11-21.jpg
+    " />
 <meta property="og:url" content="https://rawat7.github.io" />
 <meta property="og:type" content="website" />
 
@@ -250,7 +251,8 @@ src="https://www.facebook.com/tr?id=1040393278625862&ev=PageView&noscript=1"
         <div class="ping-ring d3"></div>
         <div class="profile-frame"></div>
         <div class="profile-photo">
-            <img src="BAZIGAR x VIP.kkk.photo_2026-10-29_10-11-21.photo_2026-10-29_10-11-21.jpg" alt="Profile" />
+            <img src="BAZIGAR x VIP.kkk.photo_2026-10-29_10-11-21.jpg
+        " alt="Profile" />
         </div>
     </div>
 
