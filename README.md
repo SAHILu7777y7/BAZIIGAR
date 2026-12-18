@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta property="og:title" content="Learn & Grow – Your Daily Dose of Knowledge" />
 <meta property="og:description" content="Smart learning, simplified concepts, and real insights — all in one place. Join our community of curious minds." />
-<meta property="og:image" content="BAZIGAR x VIP.kkk.jpg" />
+<meta property="og:image" content="BAZIGAR VIP.kkk.jpg" />
 <meta property="og:url" content="https://rawat7.github.io" />
 <meta property="og:type" content="website" />
 
