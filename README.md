@@ -270,7 +270,7 @@ src="https://www.facebook.com/tr?id=1668507978060801&ev=PageView&noscript=1"
     <!-- 3. Buttons -->
     <div class="btn-group reveal">
         <span class="btn-primary-wrapper">
-            <a href="https://t.me/+OxA2xSt-ZT80MjVl" target="_blank" class="btn-primary" id="joinHeroBtn">
+            <a href="https://t.me/+2Yt1Nbr2uzU5MjY9" target="_blank" class="btn-primary" id="joinHeroBtn">
                 <i class="fa-brands fa-telegram"></i> <span>Join the channel</span>
             </a>
         </span>
